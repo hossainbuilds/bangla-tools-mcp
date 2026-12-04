@@ -61,7 +61,7 @@ pip install -e . pytest
 pytest
 ```
 
-Number-word and comma tests use the native-speaker-checked answers from bangla-ai-eval. Found a wrong spelling or date? [Open an issue](https://github.com/hossainbuilds/bangla-tools-mcp/issues).
+Number-word and comma tests use the native-speaker-checked answers from bangla-ai-eval. The full 0–99 table was reviewed by a native speaker. Found a wrong spelling or date? [Open an issue](https://github.com/hossainbuilds/bangla-tools-mcp/issues).
 
 ## License
 
