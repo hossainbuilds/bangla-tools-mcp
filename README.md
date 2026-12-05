@@ -54,6 +54,12 @@ Without uv: `pip install bangla-tools-mcp`, then use `bangla-tools-mcp` as the c
 
 Then ask, for example: *"১৬ ডিসেম্বর ২০২৬ বাংলা কত তারিখ?"* or *"Write 1,25,00,000 in Bangla words."*
 
+## Glama
+
+[![hossainbuilds/bangla-tools-mcp MCP server](https://glama.ai/mcp/servers/hossainbuilds/bangla-tools-mcp/badges/score.svg)](https://glama.ai/mcp/servers/hossainbuilds/bangla-tools-mcp)
+
+See the [Glama listing](https://glama.ai/mcp/servers/hossainbuilds/bangla-tools-mcp) to browse the tools and the quality score, or try them with [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## Development
 
 ```sh
