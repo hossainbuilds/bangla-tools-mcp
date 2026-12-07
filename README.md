@@ -2,7 +2,7 @@
 
 <!-- mcp-name: io.github.hossainbuilds/bangla-tools-mcp -->
 
-An [MCP](https://modelcontextprotocol.io) server that gives AI assistants like Claude three small Bangla tools, for things language models often get wrong.
+An [MCP](https://modelcontextprotocol.io) server that gives AI assistants and coding agents three small Bangla tools, for things language models often get wrong.
 
 > AI বাংলায় যেসব জায়গায় ভুল করে, তার তিনটার জন্য ছোট টুল: সংখ্যার নাম, বাংলা তারিখ, লাখ-কোটি কমা।
 
@@ -37,7 +37,7 @@ You need [uv](https://docs.astral.sh/uv/).
 claude mcp add bangla-tools -- uvx bangla-tools-mcp
 ```
 
-**Claude Desktop, Cursor and other clients**
+**Claude Desktop, Cursor, Grok Build and other MCP clients**
 
 ```json
 {
