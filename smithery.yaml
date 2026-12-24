@@ -1,0 +1,12 @@
+# Smithery MCP directory configuration (https://smithery.ai)
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+    additionalProperties: false
+  commandFunction: |-
+    () => ({
+      command: "uvx",
+      args: ["bangla-tools-mcp"]
+    })

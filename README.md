@@ -2,6 +2,11 @@
 
 <!-- mcp-name: io.github.hossainbuilds/bangla-tools-mcp -->
 
+[![CI](https://github.com/hossainbuilds/bangla-tools-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/hossainbuilds/bangla-tools-mcp/actions/workflows/ci.yml)
+[![PyPI version](https://img.shields.io/pypi/v/bangla-tools-mcp.svg)](https://pypi.org/project/bangla-tools-mcp/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](./pyproject.toml)
+
 An [MCP](https://modelcontextprotocol.io) server that gives AI assistants and coding agents three small Bangla tools, for things language models often get wrong.
 
 > AI বাংলায় যেসব জায়গায় ভুল করে, তার তিনটার জন্য ছোট টুল: সংখ্যার নাম, বাংলা তারিখ, লাখ-কোটি কমা।
@@ -17,11 +22,11 @@ Both models formatted lakh/crore commas correctly in that run. The tool is here 
 
 ## Tools
 
-| Tool | Example |
-| --- | --- |
-| `number_to_bangla_words` | `53` → তিপ্পান্ন, `350000` → তিন লক্ষ পঞ্চাশ হাজার |
-| `gregorian_to_bangla_date` | `2026-12-16` → ১ পৌষ ১৪৩৩ |
-| `format_bangla_number` | `1234567` → ১২,৩৪,৫৬৭ |
+| Tool | Input | Output |
+| --- | --- | --- |
+| `number_to_bangla_words` | `53` / `350000` / `12500000` | `তিপ্পান্ন` / `তিন লক্ষ পঞ্চাশ হাজার` / `এক কোটি পঁচিশ লক্ষ` |
+| `gregorian_to_bangla_date` | `2026-12-16` / `2026-04-14` | `১ পৌষ ১৪৩৩` / `১ বৈশাখ ১৪৩৩` |
+| `format_bangla_number` | `1234567` / `10000000` | `১২,৩৪,৫৬৭` / `১,০০,০০,০০০` |
 
 All three are local calculations: no network access and no API keys.
 
@@ -37,7 +42,7 @@ You need [uv](https://docs.astral.sh/uv/).
 claude mcp add bangla-tools -- uvx bangla-tools-mcp
 ```
 
-**Claude Desktop, Cursor, Grok Build and other MCP clients**
+**Claude Desktop, Cursor, and other JSON MCP clients**
 
 ```json
 {
@@ -48,6 +53,14 @@ claude mcp add bangla-tools -- uvx bangla-tools-mcp
     }
   }
 }
+```
+
+**OpenAI Codex CLI (`~/.codex/config.toml`)**
+
+```toml
+[mcp_servers.bangla-tools]
+command = "uvx"
+args = ["bangla-tools-mcp"]
 ```
 
 Without uv: `pip install bangla-tools-mcp`, then use `bangla-tools-mcp` as the command.
